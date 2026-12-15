@@ -18,7 +18,9 @@ J'aimerais explorer davantage les différents mécanismes pouvant être associé
 ## 2. Ce que j'ai trouvé le plus difficile
 
 ### Difficultés rencontrées
-Ce que j'ai trouvé le plus difficile dans le module 2 est l'expérimentation avec les systèmes pneumatiques durant la troisième semaine. Le nombre de composantes et de manipulations nécessaires pour réaliser le montage portait parfois à confusion.
+Ce que j'ai trouvé le plus difficile dans le module 2 est l'expérimentation avec les systèmes pneumatiques durant la troisième semaine. Le nombre de composantes et de manipulations nécessaires pour réaliser le montage prêtait parfois à confusion.
+
+Lors de nos premiers tests avec un petit sac en plastique, il fallait s'assurer que celui-ci était bien scellé, puisque les fuites d'air l'empêchaient de se gonfler correctement.
 
 Nous avons également rencontré des difficultés lors de la fabrication de la structure gonflable. Notre objectif était de créer une forme de coeur, ce qui demandait de bien réfléchir à l'emplacement du ruban adhésif. Cependant, la structure ne conservait pas bien la forme souhaitée lors du gonflage. 
 
