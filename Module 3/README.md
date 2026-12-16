@@ -1,7 +1,7 @@
 # Module 3 : journal de bord individuel
 
 **Projet final : Jardin en suspens**
-Ce journal de bord présente mes contributions personnelles à la réalisation de notre projet final. La documentation collective présente le concept, son évolution et le fonctionnement global du prototype.
+Ce journal de bord présente mes contributions personnelles à la réalisation de notre projet final. Le lien vers la documentation collective est présentée à la fin de ce README.
 
 ## 1. Phase d'idéation et conception initiale
 
@@ -45,3 +45,6 @@ La stabilité de l'arbre était également un défi en raison de la répartition
 Ce projet m'a permis de combiner des techniques artistiques avec la programmation et l'électronique, mais aussi de mieux comprendre l'influence des propriétés physiques et esthétiques des matériaux sur nos choix de conception.
 
 Avec du recul, j'aimerais explorer davantage les possibilités offertes par les systèmes pneumatiques, mentionnées dans mon README du module 2, afin de produire des mouvements plus fluides et organiques qui renforceraient l'impression de respiration de l'arbre et l'aspect immersif de notre lampe de relaxation.
+
+Le dossier partagé contient le journal de bord collectif, les logigrammes, les codes, les photographies et les vidéos documentant les différentes étapes du projet : https://etsmtl365-my.sharepoint.com/:f:/r/personal/hind_elibrami_1_ens_etsmtl_ca/Documents/Documentation%20collective%20-%20DSN230?d=wb9b8c0083905478e838f6ac302f559d9&csf=1&web=1&e=OZp45c
+ 
