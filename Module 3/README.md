@@ -46,5 +46,6 @@ Ce projet m'a permis de combiner des techniques artistiques avec la programmatio
 
 Avec du recul, j'aimerais explorer davantage les possibilités offertes par les systèmes pneumatiques, mentionnées dans mon README du module 2, afin de produire des mouvements plus fluides et organiques qui renforceraient l'impression de respiration de l'arbre et l'aspect immersif de notre lampe de relaxation.
 
+## Documentation collective
 Le dossier partagé contient le journal de bord collectif, les logigrammes, les codes, les photographies et les vidéos documentant les différentes étapes du projet : https://etsmtl365-my.sharepoint.com/:f:/r/personal/hind_elibrami_1_ens_etsmtl_ca/Documents/Documentation%20collective%20-%20DSN230?d=wb9b8c0083905478e838f6ac302f559d9&csf=1&web=1&e=OZp45c
  
